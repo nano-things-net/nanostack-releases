@@ -1,0 +1,11 @@
+PackageIdentifier: NanoThingsNet.Nanostack
+PackageVersion: 0.0.1
+InstallerType: portable
+Installers:
+  - Architecture: x64
+    InstallerUrl: https://github.com/nano-things-net/nanostack-releases/releases/download/v0.0.1/nanostack.exe
+    InstallerSha256: <SHA256_FROM_winget_hash>
+Commands:
+  - nanostack
+ManifestType: installer
+ManifestVersion: 1.10.0

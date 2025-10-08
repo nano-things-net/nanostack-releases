@@ -1,0 +1,14 @@
+PackageIdentifier: NanoThingsNet.Nanostack
+PackageVersion: 0.0.1
+PackageLocale: en-US
+Publisher: Nanotel, Ltd.
+PublisherUrl: https://github.com/nano-things-net
+PackageName: NanoStack
+PackageUrl: https://github.com/nano-things-net/nanostack-releases
+Moniker: nanostack
+ShortDescription: Single-file portable appliance that initializes its folder on first run.
+License: Proprietary
+LicenseUrl: https://raw.githubusercontent.com/nano-things-net/nanostack-releases/v0.0.1/EULA.txt
+ReleaseNotesUrl: https://github.com/nano-things-net/nanostack-releases/releases/tag/v0.0.1
+ManifestType: defaultLocale
+ManifestVersion: 1.10.0
